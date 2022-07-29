@@ -114,7 +114,6 @@ impl<T, U> Framed<T, U> {
                         eof: false,
                         is_readable: false,
                         buffer: BytesMut::with_capacity(capacity),
-                        has_errored: false,
                     },
                     write: WriteFrame {
                         buffer: BytesMut::with_capacity(capacity),
